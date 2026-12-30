@@ -1,0 +1,10 @@
+===== SALES USERS =====
+uid=1001(ali295) gid=1001(sales295) groups=1001(sales295)
+uid=1002(sara295) gid=1001(sales295) groups=1001(sales295)
+===== HR USERS =====
+uid=1003(omar295) gid=1002(hr295) groups=1002(hr295)
+uid=1004(zara295) gid=1002(hr295) groups=1002(hr295)
+===== FOLDER PERMISSIONS =====
+drwxrws--- 2 root sales295 4096 Dec 30 22:54 /srv/sales295
+drwxrws--- 2 root hr295 4096 Dec 30 22:54 /srv/hr295
+drwx------ 2 root root 4096 Dec 30 22:54 /srv/backups
