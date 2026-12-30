@@ -1,0 +1,7 @@
+===== ALI WRITES TO SALES FILE =====
+===== SARA ADDS TO SALES FILE =====
+===== OMAR TRIES TO ACCESS SALES =====
+ls: cannot open directory '/srv/sales295': Permission denied
+===== SALES FOLDER LONG LISTING =====
+total 4
+-rw-rw---- 1 ali295 sales295 33 Dec 30 23:07 target.txt
