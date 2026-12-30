@@ -1,0 +1,2 @@
+30 2 * * * /bin/bash /home/ronaq/csc4726-final-2312295/backup.sh sales295
+30 2 * * * /bin/bash /home/ronaq/csc4726-final-2312295/backup.sh hr295
