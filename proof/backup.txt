@@ -1,0 +1,10 @@
+===== TEST 1: NO TEAM PROVIDED =====
+Usage: sudo ./backup.sh team
+===== TEST 2: NONEXISTENT TEAM =====
+/srv/nothing does not exist
+===== TEST 3: SALES BACKUP =====
+tar: Removing leading `/' from member names
+backup saved to: /srv/backups/sales295_2026-12-30.tar.gz
+===== TEST 4: FILES INSIDE BACKUP =====
+srv/sales295/
+srv/sales295/target.txt
