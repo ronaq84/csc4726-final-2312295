@@ -1,0 +1,10 @@
+===== BACKUP ARCHIVE =====
+total 4.0K
+-rw-r--r-- 1 root root 202 Dec 30 23:12 sales295_2026-12-30.tar.gz
+===== RESTORED FILE CONTENTS =====
+sales target 100
+checked by sara
+===== RESTORED FILE PERMISSIONS =====
+-rw-rw---- 1 ali295 sales295 33 Dec 30 23:07 /srv/sales295/target.txt
+===== RESTORED FILE GROUP =====
+ali295 sales295 660 /srv/sales295/target.txt
